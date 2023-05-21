@@ -4,6 +4,8 @@ If you have some electronics experience this couldn’t be any simpler:
 * AL5686 USB-C dac-amplifier module
 * 7mm axial inductor of around 12 Ohms and 1 mH
 
+# Assembly
+
 The inductor connects to the right channel and the left is left empty.
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="100">
