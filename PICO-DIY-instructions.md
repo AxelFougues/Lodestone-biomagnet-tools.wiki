@@ -6,7 +6,7 @@ If you have some electronics experience this couldn’t be any simpler:
 
 # Assembly:
 
-The inductor connects to the right channel and ground. The left and mic are left empty.
+The inductor connects to the right channel and ground. The left and mic are left empty. If you wish to use the 3D files provided to enclose the pico then make sure to align the inductor well with the end of the board by pre-bending and cutting the legs very short (see image).
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="300">
 
