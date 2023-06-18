@@ -4,7 +4,7 @@ If you have some electronics experience this couldn’t be any simpler:
 * AL5686 USB-C dac-amplifier module | [Source Example](https://a.aliexpress.com/_EQsh2n7?fbclid=IwAR3O00kqa1xlKGV39q8-7T0Wh9IGMVTKv-HuCqYDKqyAPBPIeS6ucHrJeCE) | [Other Source](https://a.aliexpress.com/_EufYmZr?fbclid=IwAR0X7bp_UwE8VibzjBPnhKxwLPkDkCiEglwwGpGMV1P_22CsCOwrxtbJVew)
 * 0510 axial inductor: 1 mH | 5.9 measured Ohms |  [Source example](https://a.aliexpress.com/_EQ13SUH?fbclid=IwAR02tIoviJZ9WUd-rlaN6C-EAAL-xgilIOlSJd2cQ0GiGhhwcxOnrHpvlMw) 
 
-# Assembly
+# Assembly:
 
 The inductor connects to the right channel and ground. The left and mic are left empty.
 
