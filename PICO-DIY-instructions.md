@@ -20,6 +20,7 @@ If you have some electronics experience this couldn’t be any simpler
 * 0510 axial inductor: 1 mH | 5.9 measured Ohms |  [Source example](https://a.aliexpress.com/_EQ13SUH?fbclid=IwAR02tIoviJZ9WUd-rlaN6C-EAAL-xgilIOlSJd2cQ0GiGhhwcxOnrHpvlMw) 
 ## Assembly
 The inductor connects to the right channel and ground. The left and mic are left empty. If you would like to use the 3D files provided to enclose the PICO, then please make sure to align the inductor well with the end of the board by pre-bending and cutting the legs very short. The inductor should sit flat against the end of the board. For example, in the image below the inductor is slightly offset which is not good.
+
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="300">
 
 The board is inserted into the [3D printed Body](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/3D%20Printing) piece. The Tip piece is glued on to enclose it. The cap slides onto the USB-C and might need some filing for a perfect pressure fit.
