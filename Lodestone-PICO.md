@@ -26,4 +26,4 @@ The inductor connects to the right channel and ground. The left and mic are left
 Print all three files [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/3D%20Printing).
 The board is inserted into the "body" piece. The "tip" piece is glued on to enclose it. The "cap" piece slides onto the USB-C and might need some filing for a perfect pressure fit.
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/LodestonePICO.jpg" width="500">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/LodestonePICO.jpg" width="300">
