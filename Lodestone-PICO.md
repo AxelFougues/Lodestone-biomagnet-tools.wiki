@@ -1,3 +1,5 @@
+# 🙏 Purchase and support
+You can get a PICO made just for you by choosing the right tier on my [Patreon](patreon.com/AxelFougues). They are home made with the support of the community so it can take a while for me to make a batch and send them out but I will make sure you get one!
 
 # 🚀Specifications
 ## Device
