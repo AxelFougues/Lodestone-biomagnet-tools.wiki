@@ -27,3 +27,25 @@ Print all three files [here](https://github.com/AxelFougues/Lodestone-biomagnet-
 The board is inserted into the "body" piece. The "tip" piece is glued on to enclose it. The "cap" piece slides onto the USB-C and might need some filing for a perfect pressure fit.
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/LodestonePICO.jpg" width="300">
+
+# 🩺FAQ
+
+- **Does it work with iPhones?**
+The USB stick, yes (if your IPhone has a USB-c port). The app won’t be on the Apple store any time soon.
+
+- **How strong is it?**
+It is decently strong at a 1-5mm range within the frequency range that you can feel. You lose any feeling
+at over 1cm. That said you need to keep your phone’s volume at max or close to max. I can’t really explain much more than that since there’s no good point of reference.
+
+- **Does it make a sound?**
+Nope. If you stick your finger in your ear and get it close you can use your finger as a headphone though. Fun party trick.
+
+- **Does it heat up?**
+Nope.
+
+- **Could we make it better?**
+I got slightly better results with custom coils (like 10-20%) but the sheer simplicity of using off-the-shelf modules makes it cheaper and much much easier to make.
+
+- **Should I make it myself?**
+If you have the tools then sure, you can find the parts online.
+
