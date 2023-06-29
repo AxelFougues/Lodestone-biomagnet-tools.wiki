@@ -25,19 +25,19 @@ The inductor connects to the right channel and ground. The left and mic are left
 
 - Start by pre-bending and cutting the inductor leads
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorBend.jpg" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorBend.jpg" width="300">
 
 - Use a short piece of heat shrink to cover the longer lead as it will overlap with the mic and left pads on the board
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorHeatShrink.jpg" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorHeatShrink.jpg" width="300">
 
 - Solder the inductor to the board making sure to keep the alignment perfect
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="300">
 
 - Print all three files [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/3D%20Printing).
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/3DPrint.jpg" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/3DPrint.jpg" width="300">
 
 - The board is inserted into the "body" piece. The "tip" piece is glued on to enclose it. The "cap" piece slides onto the USB-C and might need some filing for a perfect pressure fit.
 
