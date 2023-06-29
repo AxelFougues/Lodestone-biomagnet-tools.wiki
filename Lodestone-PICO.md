@@ -24,23 +24,23 @@ If you have some electronics experience this couldn’t be any simpler
 ## Assembly
 The inductor connects to the right channel and ground. The left and mic are left empty. If you would like to use the 3D files provided to enclose the PICO, then please make sure to align the inductor well with the end of the board by pre-bending and cutting the legs very short. The inductor should sit flat against the end of the board as seen in the images.
 
-- Start by pre-bending and cutting the inductor leads
+- Start by pre-bending and cutting the inductor leads. Bend them as tight as possible, right against the inductor body.
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorBend.jpg" width="300">
 
-- Use a short piece of heat shrink to cover the longer lead as it will overlap with the mic and left pads on the board
+- Use a short piece of heat shrink to cover the longer lead as it will overlap with the mic and left pads on the board. Alternatively, you could also cover the pads on the board with some substance.
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorHeatShrink.jpg" width="300">
 
-- Solder the inductor to the board making sure to keep the alignment perfect
+- Solder the inductor to the board making sure to keep the alignment perfect and the inductor right against the edge of the PCB. This part can be tricky so find a way to hold both pieces in place while you solder. Pressing them on double-sided tape can do the trick.
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="300">
 
-- Print all three files [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/3D%20Printing).
+- Print all three files [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/3D%20Printing). They can be printed in PLA with no supports (domes upwards) or in resin.
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/3DPrint.jpg" width="300">
 
-- The board is inserted into the "body" piece. The "tip" piece is glued on to enclose it. The "cap" piece slides onto the USB-C and might need some filing for a perfect pressure fit.
+- The board is inserted into the "body" piece with the USB sticking out of the USB-c-shaped hole. The smallest "tip" piece is glued on the back to enclose it. The medium "cap" piece slides onto the USB-C and might need some filing for a perfect pressure fit.
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/LodestonePICO.jpg" width="300">
 
