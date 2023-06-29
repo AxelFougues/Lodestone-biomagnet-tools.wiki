@@ -43,6 +43,8 @@ The inductor connects to the right channel and ground. The left and mic are left
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/LodestonePICO.jpg" width="300">
 
+**You're done **🎉 Now plug it in and try it!
+
 # 🩺FAQ
 
 - **Does it work with iPhones?**
