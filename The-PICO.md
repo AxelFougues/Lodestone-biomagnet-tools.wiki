@@ -9,11 +9,16 @@ You can get a PICO made just for you by choosing the right tier on my [Patreon](
 
 - Outputs: 1 (can be moded to 2)
 
+- Average output strength: 0.424 mT
+
 ## Compatibility
 - Any device supporting USB-C audio output.
 ## Performance
 ### Frequency response
-Under construction
+The PICO has and is still being analyzed with a professional Gaussmeter. All the data collected is made public in this repo:
+* [Frequency response](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/Measured%20preformance/Frequency%20response)
+
+With ZINC (over the useful 0-500Hz range and with sine,square,saw signals) the PICO has an average output of `0.424 mT` and a max of `0.517 mT`.
 
 # 🧰Do it yourself
 If you have some electronics experience this couldn’t be any simpler
