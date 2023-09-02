@@ -7,7 +7,7 @@ You can get a PICO made just for you by choosing the right tier on my [Patreon](
 
 - Weight: ?
 
-- Outputs: 1 (can be moded to 2)
+- Outputs: mono _(could be DIY'd with stereo)_
 
 - Average output strength: 0.424 mT
 
