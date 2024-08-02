@@ -1,3 +1,5 @@
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/WiredRings.png" width="400">
+
 # 🙏 Purchase and support
 
 See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog)
@@ -29,21 +31,25 @@ If you have some electronics experience this couldn’t be any simpler
 - Print one of the files, vertical or horizontal:  [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/Wired%20rings/3D%20printing). They can be printed in PLA with no supports or in resin.
 The small holes for the inductor leads can be difficult to print right. Use a hot needle or a wire to clear them out if necessary.
 
-Image here.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/3DPrint.jpg" width="400">
 
 - Start by pre-bending and cutting the inductor leads. Then slot the inductor into the ring as per the images bellow:
 
-Image here
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/PrepareInductors.jpg" width="400">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/FitInductors.jpg" width="400">
 
 - Solder a length of wire to each of the inductor leads. Remember to clean the enamel off and be careful not to melt the plastic ring.
 
-Image here.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/SolderWires.jpg" width="400">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/CutLeads.jpg" width="400">
 
 - Optionally solder a connector to the wires.
 
-Image here.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/SolderConnectors.jpg" width="400">
 
 **You're done **🎉 Now plug it in and try it!
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/Hand2.jpg" width="400">
 
 # 🩺FAQ
 
