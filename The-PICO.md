@@ -1,7 +1,6 @@
 # 🙏 Purchase and support
-You can purchase a PICO on the Dangerous Things website while they're in stock. They are home made by me with the support of the community so stock is limited.
 
-- [STORE PAGE](https://dangerousthings.com/product/lodestone-pico/)
+See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog)
 
 # 🚀Specifications
 ## Device
