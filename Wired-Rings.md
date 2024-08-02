@@ -27,6 +27,7 @@ If you have some electronics experience this couldn’t be any simpler
 ## Assembly
 
 - Print one of the files, vertical or horizontal:  [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/Wired%20rings/3D%20printing). They can be printed in PLA with no supports or in resin.
+The small holes for the inductor leads can be difficult to print right. Heat up a needle or a wire on a flame and run it through them to clear them out if necessary.
 
 Image here.
 
