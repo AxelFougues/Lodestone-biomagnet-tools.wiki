@@ -1,0 +1,62 @@
+# 🙏 Purchase and support
+
+See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog)
+
+# 🚀Specifications
+## Device
+- Dimensions: 15.5 mm inner diameter (flexible), 20 mm outer diameter (max)
+
+- Outputs: 1 channel per ring
+
+## Compatibility
+- Can be plugged into anything: amplifier, audio DAC, signal generator... Check inductor specs (link in DIY section).
+
+## Performance
+
+Depends on the source device.
+
+# 🧰Do it yourself
+If you have some electronics experience this couldn’t be any simpler
+## Parts
+
+* 0510 axial inductor: 1 mH | 5.9 measured Ohms |  [Source example](https://a.aliexpress.com/_EQ13SUH?fbclid=IwAR02tIoviJZ9WUd-rlaN6C-EAAL-xgilIOlSJd2cQ0GiGhhwcxOnrHpvlMw) 
+* 0.28 or 0.25 mm enameled copper wire
+* 3D printed ring
+* Optional connector
+
+## Assembly
+
+- Print one of the files, vertical or horizontal:  [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/Wired%20rings/3D%20printing). They can be printed in PLA with no supports or in resin.
+
+Image here.
+
+- Start by pre-bending and cutting the inductor leads. Then slot the inductor into the ring as per the images bellow:
+
+Image here
+
+- Solder a length of wire to each of the inductor leads. Remember to clean the enamel off and be careful not to melt the plastic ring.
+
+Image here.
+
+- Optionally solder a connector to the wires.
+
+Image here.
+
+**You're done **🎉 Now plug it in and try it!
+
+# 🩺FAQ
+
+- **How much power can be run through them?**
+See the rated watts for the inductor and the wire you chose. Alternatively, raise the power until the inductor feels warm.
+
+- **How strong is it?**
+It depends on the signal you feed it. In audio terms this is just a speaker, the loudness depends on your amplifier. For reference these use the same inductor as the PICOs but the PICOs are not amplified whatsoever and do not push out much power to it.
+
+- **Does it make a sound?**
+Nope. If you stick your finger in your ear and get it close you can use your finger as a headphone though. Fun party trick.
+
+- **Is one design better (vertical vs horizontal)?**
+If there is a difference it is very small and depends on your magnet's orientation and how you wear it. Overall, not really.
+
+- **Should I make it myself?**
+If you have the tools then sure, you can find the parts online.
