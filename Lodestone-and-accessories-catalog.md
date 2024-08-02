@@ -8,7 +8,7 @@ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-t
 
 Purchase : [Dangerous Things Store](https://dangerousthings.com/product/lodestone-pico/) 
 
-
+---
 
 ### [Wired Rings](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
