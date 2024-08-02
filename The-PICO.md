@@ -54,7 +54,7 @@ The inductor connects to the right channel and ground. The left and mic are left
 # 🩺FAQ
 
 - **Does it work with iPhones?**
-The USB stick, yes (if your IPhone has a USB-c port). The app won’t be on the Apple store any time soon.
+The USB stick, yes (if your IPhone has a USB-c port). The ZINC app won’t be on the Apple store any time soon but you can still use it with other apps that produce sound.
 
 - **How strong is it?**
 It is decently strong at a 1-5mm range within the frequency range that you can feel. You lose any feeling
@@ -67,7 +67,7 @@ Nope. If you stick your finger in your ear and get it close you can use your fin
 Nope.
 
 - **Could we make it better?**
-I got slightly better results with custom coils (like 10-20%) but the sheer simplicity of using off-the-shelf modules makes it cheaper and much much easier to make.
+I got slightly better results with custom coils (like 10-20%) but the sheer simplicity of using off-the-shelf modules makes it cheaper and much, much easier to make.
 
 - **Should I make it myself?**
 If you have the tools then sure, you can find the parts online.
