@@ -1,3 +1,5 @@
+<img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="400">
+
 # 🙏 Purchase and support
 
 See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog)
