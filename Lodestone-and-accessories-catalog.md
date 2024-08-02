@@ -23,4 +23,5 @@ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-t
 Purchase (2 rings): 
 * 1 month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 * 25€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
-Get in touch for the shipping address, ring type, wire length, optional connector...
+
+**Get in touch for the shipping address, ring type, wire length, optional connector...**
