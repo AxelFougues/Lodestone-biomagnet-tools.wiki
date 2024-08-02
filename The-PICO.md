@@ -33,23 +33,23 @@ The inductor connects to the right channel and ground. The left and mic are left
 
 - Start by pre-bending and cutting the inductor leads. Bend them as tight as possible, right against the inductor body.
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorBend.jpg" width="300">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorBend.jpg" width="400">
 
 - Use a short piece of heat shrink to cover the longer lead as it will overlap with the mic and left pads on the board. Alternatively, you could also cover the pads on the board with some substance.
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorHeatShrink.jpg" width="300">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/InductorHeatShrink.jpg" width="400">
 
 - Solder the inductor to the board making sure to keep the alignment perfect and the inductor right against the edge of the PCB. This part can be tricky so find a way to hold both pieces in place while you solder. Pressing them on double-sided tape can do the trick.
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="300">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/Assembly.jpg" width="400">
 
 - Print all three files [here](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/3D%20Printing). They can be printed in PLA with no supports (domes upwards) or in resin.
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/3DPrint.jpg" width="300">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/3DPrint.jpg" width="400">
 
 - The board is inserted into the "body" piece with the USB sticking out of the USB-c-shaped hole. The smallest "tip" piece is glued on the back to enclose it. The medium "cap" piece slides onto the USB-C and might need some filing for a perfect pressure fit.
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/LodestonePICO.jpg" width="300">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/LodestonePICO.jpg" width="400">
 
 **You're done **🎉 Now plug it in and try it!
 
