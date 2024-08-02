@@ -47,6 +47,9 @@ Image here.
 
 # 🩺FAQ
 
+- **Will they fit me?**
+They are designed witha slot to be semi-flexible. In addition they are printed out of PLA which can be softened up with heat to stretch tem a bit. So they should fit most fingertips.
+
 - **How much power can be run through them?**
 See the rated watts for the inductor and the wire you chose. Alternatively, raise the power until the inductor feels warm.
 
