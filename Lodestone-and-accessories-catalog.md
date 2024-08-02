@@ -28,3 +28,20 @@ or
 * 25€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
 
 **Get in touch for the shipping address, ring type, wire length, optional connector...**
+
+---
+
+### [ZINC the android app](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en) 
+
+<img src="https://play-lh.googleusercontent.com/hlI_IsPbwseoDw-Ky28TALB6Xwsbq_a4DyAfhSdOATG8fHfR93Wum7Sd-2m07XVH03m0=w240-h480-rw" width="100">
+
+A community-driven app, being developed independently, for implantable technologies and human augmentations.
+ZINC is a slick environment to manage, study, and enjoy your bio-tech. Most of all it's an experimentation platform for games, alternate reality experiences, low-level tools, and standardized tests around implantable tech.
+It provides multiple features, tools, and games specifically for the Lodestone devices.
+
+Purchase: 
+* Latest APK file available on Patreon: [ZINC Published APK](https://www.patreon.com/AbyssWalkerDev/shop/zinc-published-apk-201936?source=storefront)
+
+or
+
+* On Google Play: [ZINC The cyborg dashboard](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en)
