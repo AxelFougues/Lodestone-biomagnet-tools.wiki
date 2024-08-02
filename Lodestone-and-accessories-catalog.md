@@ -1,6 +1,6 @@
 ### [Lodestone PICO](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
-![](https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png)
+<img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="400">
 
 The PICO has the form factor of a USB-C stick. It is plug n' play on mobile and PC. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 
@@ -12,7 +12,7 @@ Purchase : [Dangerous Things Store](https://dangerousthings.com/product/lodeston
 
 ### [Wired Rings](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
-Image here.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/WiredRings.png" width="400">
 
 A set of rings for testing, experimenting and wearables.
 The rings are a very simple, cheap and convenient inductor setup to be plugged into any signal source or incorporated in your wearables.
@@ -20,8 +20,11 @@ They are made of a 3D printed minimalistic ring with an axial inductor on it and
 
 DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
-Purchase (2 rings): 
+Purchase (2 rings, shipping included): 
 * 1 month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+
+or
+
 * 25€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
 
 **Get in touch for the shipping address, ring type, wire length, optional connector...**
