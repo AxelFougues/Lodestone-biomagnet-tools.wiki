@@ -1,12 +1,12 @@
-### [Lodestone MOUSE](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/The-MOUSE) 
+### [Lodestone MOUSE](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
 <img src="https://cdn.shopify.com/s/files/1/0824/8672/2863/files/TYPEC.png?v=1693499153" width="400">
 
 This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using it. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This feedback is actively amplified for significantly stronger feedback.
 
-DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/The-MOUSE) 
+DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
-Purchase : NOT YET! 
+Purchase : Coming soon! 
 
 ---
 
@@ -16,7 +16,7 @@ Purchase : NOT YET!
 
 The PICO has the form factor of a USB-C stick. It is plug n' play on mobile and PC. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 
-DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/The-PICO) 
+DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
 Purchase : [Dangerous Things Store](https://dangerousthings.com/product/lodestone-pico/) 
 
