@@ -1,5 +1,7 @@
 <img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="400">
 
+The PICO has the form factor of a USB-C stick. It is plug n' play on mobile and PC. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
+
 # 🙏 Purchase and support
 
 See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog)
