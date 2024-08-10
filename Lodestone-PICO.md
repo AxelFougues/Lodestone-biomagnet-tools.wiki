@@ -2,23 +2,19 @@
 
 The PICO has the form factor of a USB-C stick. It is plug n' play on mobile and PC. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 
-# 🙏 Purchase and support
-
-See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog)
-
 # 🚀Specifications
-## Device
+### Device
 - Dimensions: 28 * 13 * 8 mm
 
 - Outputs: mono audio _(could be DIY'd with stereo)_
 
 - Average output strength: 0.424 mT
 
-## Compatibility
+### Compatibility
 - Any device supporting USB-C audio output.
 
-## Performance
-### Frequency response
+### Performance
+#### Frequency response
 The PICO has been and is still being analyzed with a professional Gaussmeter. All the data collected is made public in this repo:
 * [Frequency response](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/PICO/Measured%20preformance/Frequency%20response)
 
@@ -26,11 +22,11 @@ With ZINC (over the useful 0-500Hz range and with sine, square, and saw signals)
 
 # 🧰Do it yourself
 If you have some electronics experience this couldn’t be any simpler
-## Parts
+### Parts
 * AL5686 USB-C dac-amplifier module | [Source Example](https://a.aliexpress.com/_EQsh2n7?fbclid=IwAR3O00kqa1xlKGV39q8-7T0Wh9IGMVTKv-HuCqYDKqyAPBPIeS6ucHrJeCE) | [Other Source](https://a.aliexpress.com/_EufYmZr?fbclid=IwAR0X7bp_UwE8VibzjBPnhKxwLPkDkCiEglwwGpGMV1P_22CsCOwrxtbJVew)
 * 0510 axial inductor: 1 mH | 5.9 measured Ohms |  [Source example](https://a.aliexpress.com/_EQ13SUH?fbclid=IwAR02tIoviJZ9WUd-rlaN6C-EAAL-xgilIOlSJd2cQ0GiGhhwcxOnrHpvlMw) 
 * Small diameter heat shrink or equivalent
-## Assembly
+### Assembly
 The inductor connects to the right channel and ground. The left and mic are left empty. If you would like to use the 3D files provided to enclose the PICO, then please make sure to align the inductor well with the end of the board by pre-bending and cutting the legs very short. The inductor should sit flat against the end of the board as seen in the images.
 
 - Start by pre-bending and cutting the inductor leads. Bend them as tight as possible, right against the inductor body.
