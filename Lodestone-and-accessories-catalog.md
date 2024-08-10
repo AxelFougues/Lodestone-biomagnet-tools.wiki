@@ -1,6 +1,6 @@
 ### [Lodestone MOUSE](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
-<img src="https://cdn.shopify.com/s/files/1/0824/8672/2863/files/TYPEC.png?v=1693499153" width="400">
+<img src="https://cdn.shopify.com/s/files/1/0824/8672/2863/files/TYPEC.png?v=1693499153" width="200">
 
 This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using your PC/laptop. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This signal is actively amplified for a significantly stronger feedback.
 
@@ -12,7 +12,7 @@ Purchase : Coming soon!
 
 ### [Lodestone PICO](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
-<img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="400">
+<img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="200">
 
 The PICO has the form factor of a USB-C stick. It is plug & play on mobile and PC and will turn your audio output into a magnetic field. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 The PICO is currently the preferred testing device for ZINC.
@@ -25,7 +25,7 @@ Purchase : [Dangerous Things Store](https://dangerousthings.com/product/lodeston
 
 ### [Wired Rings](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/WiredRings.png" width="400">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/WiredRings.png" width="200">
 
 A set of rings for testing, experimenting and wearables.
 The rings are a very simple, cheap and convenient inductor setup to be plugged into any signal source or incorporated in your wearables.
@@ -46,7 +46,7 @@ or
 
 ### [ZINC the android app](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en) 
 
-<img src="https://play-lh.googleusercontent.com/hlI_IsPbwseoDw-Ky28TALB6Xwsbq_a4DyAfhSdOATG8fHfR93Wum7Sd-2m07XVH03m0=w240-h480-rw" width="100">
+<img src="https://play-lh.googleusercontent.com/hlI_IsPbwseoDw-Ky28TALB6Xwsbq_a4DyAfhSdOATG8fHfR93Wum7Sd-2m07XVH03m0=w240-h480-rw" width="200">
 
 A community-driven app, being developed independently, for implantable technologies and human augmentations.
 ZINC is a slick environment to manage, study, and enjoy your bio-tech. Most of all it's an experimentation platform for games, alternate reality experiences, low-level tools, and standardized tests around implantable tech.
