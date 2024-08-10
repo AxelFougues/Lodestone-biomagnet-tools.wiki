@@ -23,7 +23,10 @@ Compatible with any PC and mobile device.
 TBD.
 
 # 🧰Do it yourself
-This mod involves some precise soldering and 3D printing.
+
+### Difficulty: ⭐⭐⭐
+### Price: 💸💸
+
 ### Parts
 * An FMOUSE | [Source](https://fmouse.shop/)
 * A small Bluetooth audio amplifier CA-6928 | [Source example](https://www.aliexpress.com/item/1005007419804444.html?spm=a2g0o.order_list.order_list_main.11.687318020q65Bx) 
