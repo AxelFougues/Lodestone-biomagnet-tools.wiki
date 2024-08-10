@@ -3,12 +3,8 @@
 This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using it. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips.
 This feedback is actively amplified for significantly stronger feedback.
 
-# 🙏 Purchase and support
-
-See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog)
-
 # 🚀Specifications
-## Device
+### Device
 - Dimensions: 28 * 13 * 8 mm
 
 - Outputs: stereo audio _(left and right)_
@@ -17,24 +13,24 @@ See the [Lodestone and accessories catalog](https://github.com/AxelFougues/Lodes
 
 - All features of the original mouse : [FMOUSE](https://fmouse.shop/)
 
-## Compatibility
+### Compatibility
 The mouse can switch seamlessly between 3 connections: 2.4GHz USB A dongle and 2 Bluetooth connections (no dongle). 
 The haptic feedback connects over audio Bluetooth separately.
 Compatible with any PC and mobile device.
 
-## Performance
+### Performance
 ### Frequency response
 TBD.
 
 # 🧰Do it yourself
 This mod involves some precise soldering and 3D printing.
-## Parts
+### Parts
 * An FMOUSE | [Source](https://fmouse.shop/)
 * A small Bluetooth audio amplifier CA-6928 | [Source example](https://www.aliexpress.com/item/1005007419804444.html?spm=a2g0o.order_list.order_list_main.11.687318020q65Bx) 
 * 2* 0510 axial inductor: 1 mH | 5.9 measured Ohms |  [Source example](https://a.aliexpress.com/_EQ13SUH?fbclid=IwAR02tIoviJZ9WUd-rlaN6C-EAAL-xgilIOlSJd2cQ0GiGhhwcxOnrHpvlMw) 
 * Thin wires, 0.28mm enameled copper wires for example
 
-## Assembly
+### Assembly
 - Start by disassembling the mouse. This is made pretty easy thanks to the magnetic cover and standard screws. Unplug the battery and pull the white plastic connector off the two pins. Carefully straighten the two pins.
 
 - On the underside of the PCB solder wires to the pads as in the pictures. This will be the power for our little Bluetooth module.
