@@ -21,7 +21,8 @@ The PICO has been and is still being analyzed with a professional Gaussmeter. Al
 With ZINC (over the useful 0-500Hz range and with sine, square, and saw signals) the PICO has an average output of `0.424 mT` and a max of `0.517 mT`.
 
 # 🧰Do it yourself
-Difficulty: ⭐⭐
+### Difficulty: ⭐
+### Price: 💸
 
 ### Parts
 * AL5686 USB-C dac-amplifier module | [Source Example](https://a.aliexpress.com/_EQsh2n7?fbclid=IwAR3O00kqa1xlKGV39q8-7T0Wh9IGMVTKv-HuCqYDKqyAPBPIeS6ucHrJeCE) | [Other Source](https://a.aliexpress.com/_EufYmZr?fbclid=IwAR0X7bp_UwE8VibzjBPnhKxwLPkDkCiEglwwGpGMV1P_22CsCOwrxtbJVew)
