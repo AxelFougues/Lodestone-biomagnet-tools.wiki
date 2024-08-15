@@ -24,14 +24,15 @@ TBD.
 
 # 🧰Do it yourself
 
-### Difficulty: ⭐⭐⭐
+### Difficulty: ⭐⭐⭐⭐
 ### Price: 💸💸
 
 ### Parts
 * An FMOUSE | [Source](https://fmouse.shop/)
-* A small Bluetooth audio amplifier CA-6928 | [Source example](https://www.aliexpress.com/item/1005007419804444.html?spm=a2g0o.order_list.order_list_main.11.687318020q65Bx) 
+* A small Bluetooth audio amplifier PAM8406 | [Source example](https://www.aliexpress.com/item/4001163322601.html?spm=a2g0o.detail.0.0.695e0bwP0bwPZX&mp=1) 
 * 2* 0510 axial inductor: 1 mH | 5.9 measured Ohms |  [Source example](https://a.aliexpress.com/_EQ13SUH?fbclid=IwAR02tIoviJZ9WUd-rlaN6C-EAAL-xgilIOlSJd2cQ0GiGhhwcxOnrHpvlMw) 
 * Thin wires, 0.28mm enameled copper wires for example
+* 3D printer
 
 ### Assembly
 - Start by disassembling the mouse. This is made pretty easy thanks to the magnetic cover and standard screws. Unplug the battery and pull the white plastic connector off the two pins. Carefully straighten the two pins.
