@@ -2,11 +2,18 @@
 
 <img src="https://cdn.shopify.com/s/files/1/0824/8672/2863/files/TYPEC.png?v=1693499153" width="200">
 
-This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using your PC/laptop. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This signal is actively amplified for a significantly stronger feedback.
+This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using your PC/laptop. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This signal is actively amplified for significantly stronger feedback.
 
-DIY and specs : WIP - [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
+DIY and specs: WIP - [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
-Purchase : Coming soon! 
+Purchase : (modded mouse + accessories in original packaging, shipping **NOT** included): 
+* 1-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+
+or
+
+* 30€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
+
+**Get in touch for the shipping address/cost and mouse color...** 
 
 ---
 
@@ -14,7 +21,7 @@ Purchase : Coming soon!
 
 <img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="200">
 
-The PICO has the form factor of a USB-C stick. It is plug & play on mobile and PC and will turn your audio output into a magnetic field. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
+The PICO has the form factor of a USB-C stick. It is plug-and-play on mobile and PC and will turn your audio output into a magnetic field. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 The PICO is currently the preferred testing device for ZINC.
 
 DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
@@ -27,14 +34,14 @@ Purchase : [Dangerous Things Store](https://dangerousthings.com/product/lodeston
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/WiredRings.png" width="200">
 
-A set of rings for testing, experimenting and wearables.
-The rings are a very simple, cheap and convenient inductor setup to be plugged into any signal source or incorporated in your wearables.
-They are made of a 3D printed minimalistic ring with an axial inductor on it and have a very thin and lightweight wire to connect them to a device of your choosing.
+A set of rings for testing, experimenting, and wearables.
+The rings are a very simple, cheap, and convenient inductor setup to be plugged into any signal source or incorporated into your wearables.
+They are made of a 3D-printed minimalistic ring with an axial inductor on it and have a very thin and lightweight wire to connect them to a device of your choosing.
 
 DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
 Purchase (2 rings, shipping included): 
-* 1 month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* 1-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
 
