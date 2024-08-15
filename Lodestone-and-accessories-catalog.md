@@ -31,7 +31,7 @@ Purchase :
 
 or
 
-[Dangerous Things Store](https://dangerousthings.com/product/lodestone-pico/) 
+* Directly from Dangerous Things: [Dangerous Things Store:Lodestone PICO](https://dangerousthings.com/product/lodestone-pico/) 
 
 ---
 
