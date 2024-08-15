@@ -22,7 +22,7 @@ Compatible with any PC and mobile device.
 ### Frequency response
 TBD.
 
-# 🧰Do it yourself
+# 🧰Do it yourself --- WIP DON'T USE YET
 
 ### Difficulty: ⭐⭐⭐⭐
 ### Price: 💸💸
