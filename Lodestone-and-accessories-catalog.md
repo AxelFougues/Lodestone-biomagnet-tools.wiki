@@ -2,7 +2,7 @@
 
 <img src="https://cdn.shopify.com/s/files/1/0824/8672/2863/files/TYPEC.png?v=1693499153" width="200">
 
-This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using your PC/laptop. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This signal is actively amplified for significantly stronger feedback.
+This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using your PC/laptop/tablet/phone. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This signal is actively amplified for significantly stronger feedback.
 
 DIY and specs: WIP - [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
