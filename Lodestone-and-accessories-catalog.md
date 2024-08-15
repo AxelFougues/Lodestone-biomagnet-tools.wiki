@@ -26,7 +26,12 @@ The PICO is currently the preferred testing device for ZINC.
 
 DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
-Purchase : [Dangerous Things Store](https://dangerousthings.com/product/lodestone-pico/) 
+Purchase : 
+* 1-month "Expedition Leader" tier on Patreon (**shipping included**, contact me for address and color): [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+
+or
+
+[Dangerous Things Store](https://dangerousthings.com/product/lodestone-pico/) 
 
 ---
 
