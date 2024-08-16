@@ -28,7 +28,7 @@ This feedback is actively amplified for significantly stronger feedback.
 
 - Average output strength: --- mT
 
-- All features of the original mouse : [FMOUSE](https://fmouse.shop/) Including: RGB light with multiple modes, silent buttons, desktop button, DPI settings, 3 connections at once, magnetic lid, fully transparent case, multiple colors.
+- All features of the original mouse : [FMOUSE](https://fmouse.shop/). Including: RGB light with multiple modes, silent buttons, desktop button, DPI settings, 3 connections at once, magnetic lid, fully transparent case, multiple colors.
 
 ### Compatibility
 The mouse can switch seamlessly between 3 connections: 2.4GHz USB A dongle and 2 Bluetooth connections (no dongle). 
