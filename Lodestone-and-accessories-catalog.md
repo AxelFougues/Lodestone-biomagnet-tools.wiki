@@ -8,12 +8,12 @@ This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a ma
 #### 🛠️ DIY and specs: 
 WIP - [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
-#### 🛒 Purchase (modded mouse + accessories in original packaging, **shipping NOT included**): 
-* 2-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+#### 🛒 Purchase (modded mouse + accessories in original packaging, **shipping included**): 
+* 3-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
 
-* 40€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
+* 75€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
 
 **Get in touch for the shipping address/cost and mouse color...** 
 
