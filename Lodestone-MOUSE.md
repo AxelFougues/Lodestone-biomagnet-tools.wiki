@@ -89,7 +89,7 @@ The modded FMOUSE in its original packaging with its original instructions and a
 A little bit at full volume. Everything is done to minimize that but those inductors do shake a lot and end up turning anything into a speaker if you let them.
 
 - **Does it heat up?**
-Prolonged use at max volume can heat up and possibly damage the inductors and their plastic brackets. Use reasonably. 
+Prolonged use at max volume can heat up and possibly damage the inductors and their plastic brackets. Use reasonably or use the internal "volume" adjustment.
 
 - **Should I make it myself?**
 This one takes a little bit of work and skill so don't start your DIY career with this. You can find all the parts online.
