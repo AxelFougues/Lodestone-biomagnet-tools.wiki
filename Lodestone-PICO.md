@@ -10,6 +10,8 @@ The PICO has the form factor of a USB-C stick. It is plug n' play on mobile and 
 
 - Average output strength: 0.424 mT
 
+- Amplified: No
+
 ### Compatibility
 - Any device supporting USB-C audio output.
 
