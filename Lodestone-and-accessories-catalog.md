@@ -1,6 +1,7 @@
 ### [Lodestone MOUSE](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
-<img src="https://cdn.shopify.com/s/files/1/0824/8672/2863/files/TYPEC.png?v=1693499153" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/MOUSE.png" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Branding%20templates/MOUSEIcon.png" height="60" align="right">
 
 This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using your PC/laptop/tablet/phone. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This signal is actively amplified for significantly stronger feedback.
 
@@ -20,6 +21,7 @@ or
 ### [Lodestone PICO](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
 <img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Branding%20templates/PICOIcon.png" height="60" align="right">
 
 The PICO has the form factor of a USB-C stick. It is plug-and-play on mobile and PC and will turn your audio output into a magnetic field. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 The PICO is currently the preferred testing device for ZINC.
