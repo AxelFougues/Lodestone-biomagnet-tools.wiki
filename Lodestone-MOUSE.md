@@ -55,6 +55,8 @@ TBD.
 ### Assembly
 - Start by printing one of each STLs found in [Lodestone-biomagnet-tools/MOUSE /3D Prints](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/MOUSE/3D%20Prints) so they are ready when needed. Some supports are needed and since the parts are tiny you should use the finest print quality you have.
 
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/3DPrints.jpg" width="400">
+
 - Now let's prepare the Bluetooth module. Start by de-soldering and removing the jack audio port. Then short the two pads as shown in the picture below.
 
 - Using a small hand file or a dremel, file down the rectangular groove under the jack port into a nice 6mm diameter semi-circle. No functional traces run through that space so be gentle and everything should be fine.
