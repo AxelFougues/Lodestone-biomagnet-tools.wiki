@@ -18,8 +18,6 @@ This feedback is actively amplified for significantly stronger feedback.
 
 # 🚀Specifications
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Branding%20templates/MOUSEIcon.png" height="80">
-
 ### Device
 - Dimensions: 28 * 13 * 8 mm
 
