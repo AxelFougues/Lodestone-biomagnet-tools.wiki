@@ -13,7 +13,7 @@ WIP - [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/
 
 or
 
-* 75€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
+* 80€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
 
 **Get in touch for the shipping address/cost and mouse color...** 
 
