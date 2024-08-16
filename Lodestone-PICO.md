@@ -2,7 +2,7 @@
 
 The PICO has the form factor of a USB-C stick. It is plug n' play on mobile and PC. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 
-⚠️ Warnings & Instructions
+# ⚠️ Warnings & Instructions
 - The PICO registers as "headphones" when plugged in. Some Android devices are known to have a hard time detecting headphones on their USB port. This is not specific to the PICO. There is no known solution to this other than plugging it in a couple of times until it works. Hopefully, a future Android update will fix that. 
 
 - The PICO is not actively amplified. It is strongly recommended to use it at full volume.
