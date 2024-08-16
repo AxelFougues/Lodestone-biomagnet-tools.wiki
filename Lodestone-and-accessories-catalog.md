@@ -5,9 +5,10 @@
 
 This is a modded [FMOUSE](https://fmouse.shop/) that produces your audio as a magnetic field over the two mouse buttons. This way you can get two-channel haptic feedback while using your PC/laptop/tablet/phone. It connects over Bluetooth and routes your audio through two inductors right beneath your fingertips. This signal is actively amplified for significantly stronger feedback.
 
-DIY and specs: WIP - [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
+#### 🛠️ DIY and specs: 
+WIP - [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
-Purchase : (modded mouse + accessories in original packaging, **shipping NOT included**): 
+#### 🛒 Purchase (modded mouse + accessories in original packaging, **shipping NOT included**): 
 * 2-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
@@ -26,9 +27,9 @@ or
 The PICO has the form factor of a USB-C stick. It is plug-and-play on mobile and PC and will turn your audio output into a magnetic field. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
 The PICO is currently the preferred testing device for ZINC.
 
-DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
+#### 🛠️ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
-Purchase : 
+#### 🛒 Purchase : 
 * 1-month "Expedition Leader" tier on Patreon (**shipping included**, contact me for address and color): [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
@@ -45,9 +46,9 @@ A set of rings for testing, experimenting, and wearables.
 The rings are a very simple, cheap, and convenient inductor setup to be plugged into any signal source or incorporated into your wearables.
 They are made of a 3D-printed minimalistic ring with an axial inductor on it and have a very thin and lightweight wire to connect them to a device of your choosing.
 
-DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
+#### 🛠️ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
-Purchase (2 rings, **shipping included**): 
+#### 🛒 Purchase (2 rings, **shipping included**): 
 * 1-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
@@ -66,7 +67,7 @@ A community-driven app, being developed independently, for implantable technolog
 ZINC is a slick environment to manage, study, and enjoy your bio-tech. Most of all it's an experimentation platform for games, alternate reality experiences, low-level tools, and standardized tests around implantable tech.
 It provides multiple features, tools, and games specifically for the Lodestone devices.
 
-Purchase: 
+#### 🛒 Purchase: 
 * Latest APK file available on Patreon: [ZINC Published APK](https://www.patreon.com/AbyssWalkerDev/shop/zinc-published-apk-201936?source=storefront)
 
 or
