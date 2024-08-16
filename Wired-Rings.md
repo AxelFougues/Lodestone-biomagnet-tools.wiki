@@ -1,5 +1,9 @@
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/WiredRings.png" width="400">
 
+# ⚠️ Warnings & Instructions
+
+- While stretchy these rings might not fit you if you have large fingers. If so consider modifying the STL.
+
 # 🚀Specifications
 
 ### Device
@@ -27,6 +31,11 @@ Depends on the source device.
 * 0.28 or 0.25 mm enameled copper wire
 * 3D printed ring
 * Optional connector
+
+### Tools
+
+- Soldering iron
+- 3D printer
 
 ### Assembly
 
