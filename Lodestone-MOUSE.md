@@ -42,8 +42,9 @@ Compatible with any PC and mobile device.
 TBD.
 
 
-# 🧰Do it yourself --- WIP DON'T USE YET
+# 🧰Do it yourself
 
+> WIP --- Images missing
 ### Difficulty: ⭐⭐⭐⭐
 ### Price: 💸💸
 
