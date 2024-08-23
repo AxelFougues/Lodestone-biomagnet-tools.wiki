@@ -21,7 +21,7 @@ or
 
 ### [Lodestone PICO](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
-<img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/PICO.png" width="200">
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Branding%20templates/PICOIcon.png" height="60" align="right">
 
 The PICO has the form factor of a USB-C stick. It is plug-and-play on mobile and PC and will turn your audio output into a magnetic field. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
