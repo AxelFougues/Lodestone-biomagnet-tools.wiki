@@ -1,4 +1,4 @@
-<img src="https://dangerousthings.com/wp-content/uploads/pico_close_up-416x416.png" width="400">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Images/PICO.png" width="400">
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/PICO/Branding%20templates/PICOIcon.png" height="60" align="right">
 
 The PICO turns audio into magnetic fields you can feel. It has the very portable form factor of a USB-C stick. It is plug n' play on mobile and PC. It's not very powerful but makes up for it by being completely passive (no need to charge) and very practical for everyday use! Simple is better!
