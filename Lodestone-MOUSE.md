@@ -44,7 +44,6 @@ TBD.
 
 # 🧰Do it yourself
 
-> WIP --- Images missing
 ### Difficulty: ⭐⭐⭐⭐
 ### Price: 💸💸
 
@@ -63,25 +62,54 @@ TBD.
 ### Assembly
 - Start by printing one of each STLs found in [Lodestone-biomagnet-tools/MOUSE /3D Prints](https://github.com/AxelFougues/Lodestone-biomagnet-tools/tree/main/MOUSE/3D%20Prints) so they are ready when needed. Some supports are needed and since the parts are tiny you should use the finest print quality you have.
 
-<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/3DPrints.jpg" width="400">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/3DPrints.jpg" height="200">
 
-- Now let's prepare the Bluetooth module. Start by de-soldering and removing the jack audio port. Then short the two pads as shown in the picture below.
+- Now let's prepare the Bluetooth module. We will start by removing the jack audio port. For that lift-off the visible contact with a needle. Break it off by bending it.
 
-- Using a small hand file or a dremel, file down the rectangular groove under the jack port into a nice 6mm diameter semi-circle. No functional traces run through that space so be gentle and everything should be fine.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/JackRemoval0.jpg" height="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/JackRemoval1.jpg" height="200">
+
+
+-  Now clamp the PCB down. Stick a tool inside the connector and use it to apply a gentle force upwards. As you pull on it keep melting the 4 pads in the back (green, blue, red, yellow) one by one over and over again. Ignore the two front ones. Slowly but surely the connector will lift up front to back. Be very careful not to force it or you will rip the pads off the PCB (yellow is very weak).
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/JackRemovalColoredPads.jpg" height="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/JackRemoval2.jpg" height="200">
+
+- The module won't work anymore, to fix it we need to short the following pads: red-yellow and blue-green. Ideally do that as shown in the picture below but if you ripped some pads off you can still solder onto the alternative points of the same color in the picture above.
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/JackRemoval3.jpg" height="200">
+
+- Using a small hand file, a drill, or a dremel, file down the rectangular groove under the jack port into a nice 6mm diameter semi-circle. No functional traces run through that space so be gentle and everything should be fine. Make sure the PCB fits nicely in the 3D printed part.
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/ModuleFilling1.jpg" height="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/ModuleFilling2.jpg" height="200">
 
 - Let's move on to the mouse. Disassemble the mouse completely. This is made easy thanks to the magnetic cover and standard screws. Unplug the battery. Discard the rectangular battery cover and the little magnet that's under it, we won't need these.
 
-- On the underside of the PCB solder wires to the pads as in the picture below. This will be the power for our little Bluetooth module.
+- On the underside of the PCB solder wires to the pads as in the picture below. One goes to the negative pin of the battery connector and the other to the left pad of the switch. This will be the power for our little Bluetooth module.
 
-- These power wires will run around the PCB and back on top of it. Put the PCB back in place and the plastic part that has the cover magnets.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/PowerWires.jpg" height="200">
 
-- Put the battery back in place and on top of it place the Bluetooth module upside-down with the speaker and power through-holes towards the front of the mouse.
+- These power wires will run around the PCB and back on top of it. Put the PCB back in place and the plastic part that has the cover magnets. Now cut those power wires to the appropriate length and solder them to the module's POWER + and - on the module's top side. The one coming from the switch is the positive.
 
-- Solder the power wires from earlier to the Bluetooth module. The one from the switch is the positive.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/PowerConnection.jpg" height="200">
 
-- Solder wire to the speaker outputs. Install the inductors in the front using the little 3D-printed brackets and route the speaker outputs to them (Careful! With the board upside-down left and right are reversed!). Space is tight under the buttons so make sure to cut the leads as short as possible and test-fit constantly to see if the buttons are obstructed.
+- Put the battery back in place. On top of it, fold over the Bluetooth module upside-down with the speaker and power through holes towards the front of the mouse.
 
-- Make sure your solder spots don't stick out too much and place the battery cover over the Bluetooth module. The bottom screw slot should fit snuggly into the semi-circle we filed in the module. Screw it down.
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/BatteryPlacement.jpg" height="200">
+
+- Prepare the inductors by bending and cutting the leads as short as possible. Solder a ~10cm wire to each end. Install them in the front using the little 3D-printed brackets and route the wires back towards the Bluetooth module. Space is tight under the buttons so make sure to cut the leads as short as possible and test-fit constantly to see if the buttons are obstructed. Insulate the scroll wheel potentiometer's outer metal part from the right inductor lead with a small piece of tape.
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/InductorPlacement.jpg" height="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/InductorTapePiece.jpg" height="200">
+
+- Cut the inductor wires and solder them to the module's speaker outputs on the bottom side which should now be facing up. (Careful! With the board upside-down left and right are reversed!). 
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/InductorConnection.jpg" height="200">
+
+- Make sure your solder spots don't stick out too much and place the 3D-printed cover over the Bluetooth module. The bottom screw slot should fit snuggly into the semi-circle we filed in the module. Screw it down.
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/MOUSE/Images/CoverPlacement.jpg" height="200">
 
 - Assemble the mouse.
 
