@@ -58,6 +58,21 @@ or
 
 ---
 
+### 3D printed parts 
+
+Want to make a Lodestone yourself but you don't have a 3D printer? We'll print them for you!
+
+#### 🛒 Purchase (any set of parts, **shipping included**): 
+* 1-month "Trusty accomplice" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+
+or
+
+* 10€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
+
+**Get in touch for the shipping address and parts required...**
+
+---
+
 ### [ZINC the android app](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en) 
 
 <img src="https://play-lh.googleusercontent.com/hlI_IsPbwseoDw-Ky28TALB6Xwsbq_a4DyAfhSdOATG8fHfR93Wum7Sd-2m07XVH03m0=w240-h480-rw" width="200">
@@ -72,3 +87,7 @@ It provides multiple features, tools, and games specifically for the Lodestone d
 or
 
 * On Google Play: [ZINC The cyborg dashboard](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en)
+
+or
+
+* Part of the "Abyss Overlord" tier rewards on Patreon along with all my other apps: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
