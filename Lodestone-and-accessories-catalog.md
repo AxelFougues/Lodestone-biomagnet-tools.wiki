@@ -49,7 +49,7 @@ They are made of a 3D-printed minimalistic ring with an axial inductor on it and
 
 ---
 
-### 3D printed parts 
+### [3D printed parts ](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-and-accessories-catalog) 
 
 Want to make a Lodestone yourself but you don't have a 3D printer? We'll print them for you!
 
