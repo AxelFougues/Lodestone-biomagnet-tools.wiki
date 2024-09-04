@@ -8,7 +8,7 @@ This is a modded mouse that produces your audio as a magnetic field over the two
 #### 🛠️ DIY and specs: [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
 #### 🛒 Purchase (modded mouse + accessories in original packaging, **shipping included**): 
-* 3-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* 3-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
 
@@ -29,7 +29,7 @@ The PICO is currently the preferred testing device for ZINC.
 #### 🛠️ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
 #### 🛒 Purchase : 
-* 1-month "Expedition Leader" tier on Patreon (**shipping included**, contact me for address and color): [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* 1-month "Expedition Leader" tier on Patreon (**shipping included**, contact me for address and color): [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
 
@@ -48,7 +48,7 @@ They are made of a 3D-printed minimalistic ring with an axial inductor on it and
 #### 🛠️ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
 #### 🛒 Purchase (2 rings, **shipping included**): 
-* 1-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* 1-month "Expedition Leader" tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
 
@@ -63,7 +63,7 @@ or
 Want to make a Lodestone yourself but you don't have a 3D printer? We'll print them for you!
 
 #### 🛒 Purchase (any set of parts, **shipping included**): 
-* 1-month "Trusty accomplice" tier on Patreon: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* 1-month "Trusty accomplice" tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 or
 
@@ -90,4 +90,4 @@ or
 
 or
 
-* Part of the "Abyss Overlord" tier rewards on Patreon along with all my other apps: [Patreon](https://patreon.com/AbyssWalkerDev?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* Part of the "Abyss Overlord" tier rewards on Patreon along with all my other apps: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
