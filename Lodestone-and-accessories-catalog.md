@@ -61,7 +61,7 @@ Want to make a Lodestone yourself but you don't have a 3D printer? We'll print t
 
 ---
 
-### [ZINC the android app](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en) 
+### [ZINC The Cybord Dashboard](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en) 
 
 <img src="https://play-lh.googleusercontent.com/hlI_IsPbwseoDw-Ky28TALB6Xwsbq_a4DyAfhSdOATG8fHfR93Wum7Sd-2m07XVH03m0=w240-h480-rw" width="200">
 
