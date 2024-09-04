@@ -7,14 +7,11 @@ This is a modded mouse that produces your audio as a magnetic field over the two
 
 #### 🛠️ DIY and specs: [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-MOUSE) 
 
-#### 🛒 Purchase (modded mouse + accessories in original packaging, **shipping included**): 
-* 3-month "Expedition Leader" or 2-month "Master Researcher" or "Legendary Explorer" tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+#### 🛒 Purchase options (modded mouse + accessories in original packaging, **shipping included**): 
+* 3-month `Expedition Leader` or `2-month Master Researcher` or `Legendary Explorer` tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* `80€` through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
 
-or
-
-* 80€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
-
-**Get in touch for the shipping address/cost and mouse color...** 
+⚠️**Get in touch for the shipping address/cost and mouse color...** 
 
 ---
 
@@ -28,12 +25,9 @@ The PICO is currently the preferred testing device for ZINC.
 
 #### 🛠️ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-PICO) 
 
-#### 🛒 Purchase : 
-* 1-month "Expedition Leader" or higher tier on Patreon (**shipping included**, contact me for address and color): [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
-
-or
-
-* Directly from Dangerous Things: [Dangerous Things Store: Lodestone PICO](https://dangerousthings.com/product/lodestone-pico/) 
+#### 🛒 Purchase options: 
+* 1-month `Expedition Leader` or higher tier on Patreon (**shipping included**, contact me for address and color): [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* `Directly from Dangerous Things`: [Dangerous Things Store: Lodestone PICO](https://dangerousthings.com/product/lodestone-pico/) 
 
 ---
 
@@ -47,14 +41,11 @@ They are made of a 3D-printed minimalistic ring with an axial inductor on it and
 
 #### 🛠️ DIY and specs : [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
-#### 🛒 Purchase (2 rings, **shipping included**): 
-* 1-month "Expedition Leader" or higher tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+#### 🛒 Purchase options (2 rings, **shipping included**): 
+* 1-month `Expedition Leader` or higher tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* `25€` through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
 
-or
-
-* 25€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
-
-**Get in touch for the shipping address, ring type, wire length, optional connector...**
+⚠️**Get in touch for the shipping address, ring type, wire length, optional connector...**
 
 ---
 
@@ -62,14 +53,11 @@ or
 
 Want to make a Lodestone yourself but you don't have a 3D printer? We'll print them for you!
 
-#### 🛒 Purchase (any set of parts, **shipping included**): 
-* 1-month "Trusty accomplice" or higher tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+#### 🛒 Purchase  options (any set of parts, **shipping included**): 
+* 1-month `Trusty Accomplice` or higher tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* `10€` through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
 
-or
-
-* 10€ through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
-
-**Get in touch for the shipping address and parts required...**
+⚠️**Get in touch for the shipping address and parts required...**
 
 ---
 
@@ -81,13 +69,8 @@ A community-driven app, being developed independently, for implantable technolog
 ZINC is a slick environment to manage, study, and enjoy your bio-tech. Most of all it's an experimentation platform for games, alternate reality experiences, low-level tools, and standardized tests around implantable tech.
 It provides multiple features, tools, and games specifically for the Lodestone devices.
 
-#### 🛒 Purchase: 
+#### 🛒 Purchase options: 
 * Latest APK file available on Patreon: [ZINC Published APK](https://www.patreon.com/AbyssWalkerDev/shop/zinc-published-apk-201936?source=storefront)
-
-or
-
 * On Google Play: [ZINC The cyborg dashboard](https://play.google.com/store/apps/details?id=com.AzApps.ZINC&hl=en)
+* Part of the `Legendary Explorer` tier rewards on Patreon along with all my other apps: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
-or
-
-* Part of the "Legendary Explorer" tier rewards on Patreon along with all my other apps: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
