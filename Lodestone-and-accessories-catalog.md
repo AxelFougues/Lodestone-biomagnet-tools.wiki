@@ -31,6 +31,24 @@ The PICO is currently the preferred testing device for ZINC.
 
 ---
 
+### [Lodestone WIRE](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-WIRE) 
+
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/WIRE/Images/WIRE.png" width="200">
+<img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/WIRE/Branding%20Templates/WIREIcon.png" height="60" align="right">
+
+This is a modular Lodestone for low-latency, real-time, and wearable applications. This one is destined for tinkerers and modders who want to explore more advanced applications.
+While it can be used for anything the other Lodestones do, it was made for demonstrating my [biomagnet hand-tracking-based feedback engine](https://github.com/AxelFougues/Biomagnet-Leap-Motion-Haptic-Engine). It provides amplification for one or two channels onto which inductors like my [Lodestone Wired Rings](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) can be plugged in. It is powered by USB type C but can accommodate a battery. It's worn like a watch around the wrist so it doesn't impede visual hand tracking and touch interactions.
+
+#### 🛠️ DIY and specs: [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-WIRE) 
+
+#### 🛒 Purchase options (device + 2 wired rings, **shipping included**): 
+* `2-month Trusty Accomplice` or any higher tier on Patreon: [Patreon](https://patreon.com/axelfougues?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+* `25€` through Paypal: [paypal.me/AxelFouguesAz](https://www.paypal.com/paypalme/my/profile)
+
+⚠️**Get in touch for the shipping address...** 
+
+---
+
 ### [Wired Rings](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
 
 <img src="https://github.com/AxelFougues/Lodestone-biomagnet-tools/blob/main/Wired%20rings/Images/WiredRings.png" width="200">
