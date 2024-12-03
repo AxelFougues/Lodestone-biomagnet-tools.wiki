@@ -20,7 +20,7 @@ This feedback is actively amplified for significantly stronger feedback.
 # 🚀Specifications
 
 ### Device
-- Dimensions: 28 * 13 * 8 mm
+- Dimensions: ? * ? * ? mm
 
 - Outputs: stereo audio _(left and right)_
 
