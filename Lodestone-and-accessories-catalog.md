@@ -41,7 +41,7 @@ While it can be used for anything the other Lodestones do, it was made for demon
 
 #### 🛠️ DIY and specs: [WIKI page](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Lodestone-WIRE) 
 
-#### 🛒 Purchase options: DIY only
+#### 🛒 Purchase options: DIY only/further development needed
 
 
 ### [Wired Rings](https://github.com/AxelFougues/Lodestone-biomagnet-tools/wiki/Wired-Rings) 
